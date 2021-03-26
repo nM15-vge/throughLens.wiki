@@ -13,24 +13,28 @@
 |------------|-----------|---------|
 | id | integer | not null, primary key |
 | imageUrl | varchar | not null, unique |
-| userId | int | not null |
+|title | varchar(30) | not null |
+|description | varchar(150) | not null |
+| userId | integer | not null |
+| albumId | integer | |
 | public | boolean | not null, default false |
 |created_at | timestamp |  not null |
 | updated_at | timestamp | not null |
 
 * userId references Users table
+* albumId references the Albums table
 
 ## **Albums**
 |Column Name | Data Type | Details |
 |------------|-----------|---------|
 | id | integer | not null, primary key |
-| photoId | integer | not null |
+| title | varchar(30) | not null |
+| description | varchar(150) | not null |
 | userId | integer | not null |
 | public | boolean | not null, default false |
 |created_at | timestamp |  not null |
 | updated_at | timestamp | not null |
 
-* photoId references Photos table
 * userId references Users table
 
 ## **FavoriteAlbums**
