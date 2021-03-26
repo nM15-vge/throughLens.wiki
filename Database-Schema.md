@@ -8,6 +8,19 @@
 |created_at | timestamp |  not null |
 | updated_at | timestamp | not null |
 
+## **Albums**
+|Column Name | Data Type | Details |
+|------------|-----------|---------|
+| id | integer | not null, primary key |
+| title | varchar(30) | not null |
+| description | varchar(150) | not null |
+| userId | integer | not null |
+| public | boolean | not null, default false |
+|created_at | timestamp |  not null |
+| updated_at | timestamp | not null |
+
+* userId references Users table
+
 ## **Photos** 
 |Column Name | Data Type | Details |
 |------------|-----------|---------|
@@ -24,18 +37,6 @@
 * userId references Users table
 * albumId references the Albums table
 
-## **Albums**
-|Column Name | Data Type | Details |
-|------------|-----------|---------|
-| id | integer | not null, primary key |
-| title | varchar(30) | not null |
-| description | varchar(150) | not null |
-| userId | integer | not null |
-| public | boolean | not null, default false |
-|created_at | timestamp |  not null |
-| updated_at | timestamp | not null |
-
-* userId references Users table
 
 ## **FavoriteAlbums**
 |Column Name | Data Type | Details |
