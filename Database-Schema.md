@@ -29,7 +29,7 @@
 |title | varchar(30) | not null |
 |description | varchar(150) | not null |
 | userId | integer | not null |
-| albumId | integer | |
+| albumId | integer | optional |
 | public | boolean | not null, default false |
 |created_at | timestamp |  not null |
 | updated_at | timestamp | not null |
