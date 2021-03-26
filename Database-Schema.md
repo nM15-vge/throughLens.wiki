@@ -1,0 +1,110 @@
+## **Users**
+|Column Name | Data Type | Details |
+|------------|-----------|---------|
+| id | integer | not null, primary key |
+| username | varchar(30) | not null, unique |
+| email | varchar(256) | not null, unique |
+| hashedPassword | string.binary | not null |
+|created_at | timestamp |  not null |
+| updated_at | timestamp | not null |
+
+## **Photos** 
+|Column Name | Data Type | Details |
+|------------|-----------|---------|
+| id | integer | not null, primary key |
+| imageUrl | varchar | not null, unique |
+| userId | int | not null |
+| public | boolean | not null, default false |
+|created_at | timestamp |  not null |
+| updated_at | timestamp | not null |
+
+* userId references Users table
+
+## **Albums**
+|Column Name | Data Type | Details |
+|------------|-----------|---------|
+| id | integer | not null, primary key |
+| photoId | integer | not null |
+| userId | integer | not null |
+| public | boolean | not null, default false |
+|created_at | timestamp |  not null |
+| updated_at | timestamp | not null |
+
+* photoId references Photos table
+* userId references Users table
+
+## **FavoriteAlbums**
+|Column Name | Data Type | Details |
+|------------|-----------|---------|
+| id | integer | not null, primary key |
+| userId | integer | not null|
+| albumId | integer | not null |
+|created_at | timestamp |  not null |
+| updated_at | timestamp | not null |
+
+* userId references Users table
+* albumId references Albums table
+
+## **FavoritePhotos** 
+|Column Name | Data Type | Details |
+|------------|-----------|---------|
+| id | integer | not null, primary key |
+| userId | integer | not null|
+| photoId | integer | not null |
+|created_at | timestamp |  not null |
+| updated_at | timestamp | not null |
+
+* userId references Users table
+* photoId references Photos table
+
+## **CommentAlbums**
+|Column Name | Data Type | Details |
+|------------|-----------|---------|
+| id | integer | not null, primary key |
+| comment | varchar(256) | not null|
+| userId | integer | not null|
+| albumId | integer | not null |
+|created_at | timestamp |  not null |
+| updated_at | timestamp | not null |
+
+* userId references the Users table
+* albumId references the Albums table
+
+## **CommentPhotos**
+|Column Name | Data Type | Details |
+|------------|-----------|---------|
+| id | integer | not null, primary key |
+| comment | varchar(256) | not null|
+| userId | integer | not null|
+| photoId | integer | not null |
+|created_at | timestamp |  not null |
+| updated_at | timestamp | not null |
+
+* userId references the Users table
+* photoId references the Photos table
+
+## **StarAlbums**
+|Column Name | Data Type | Details |
+|------------|-----------|---------|
+| id | integer | not null, primary key |
+| star | integer | not null|
+| userId | integer | not null|
+| albumId | integer | not null |
+|created_at | timestamp |  not null |
+| updated_at | timestamp | not null |
+
+* userId references the Users table
+* albumId references the Albums table
+
+## **StarPhotos** 
+|Column Name | Data Type | Details |
+|------------|-----------|---------|
+| id | integer | not null, primary key |
+| star | integer | not null|
+| userId | integer | not null|
+| photoId | integer | not null |
+|created_at | timestamp |  not null |
+| updated_at | timestamp | not null |
+
+* userId references the Users table
+* photoId references the Photos table
