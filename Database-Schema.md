@@ -2,6 +2,9 @@
 |Column Name | Data Type | Details |
 |------------|-----------|---------|
 | id | integer | not null, primary key |
+| firstName | varchar(30) | not null |
+| lastName | varchar(30) | not null |
+| avatar | varchar(255) | optional |
 | username | varchar(30) | not null, unique |
 | email | varchar(256) | not null, unique |
 | hashedPassword | string.binary | not null |
