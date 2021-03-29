@@ -1,6 +1,6 @@
 # User-facing routes
 
-### ** Sign up page**
+### **Sign up page**
  * /signup
 
 ### /
