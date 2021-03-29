@@ -4,25 +4,32 @@ The API routes in this app are used to fetch the information that will be used b
 # Photos
 * A log in user can upload pictures to their account.
   * POST /api/photos
-* A log in user get all their photos from the database.
+* A log in user can get all their photos.
   * GET /api/photos
-* A log in user get a specific photo from the database.
+* A log in user can get a specific photo.
   * GET /api/photos/:id
+* A log in user can delete their pictures.
+  * DELETE /api/photos/:id
+* A log in user can update the information of their pictures.
+  * PATCH /api/photos/:id
+
 
 # Albums 
 * A log in user can create an album
   * POST /api/albums
-* A log in user add photos to their albums.
+* A log in user can add photos to their albums.
   * GET /api/albums/:id
-* A log in user delete an album 
+* A log in user can delete an album 
   * DELETE /api/albums/:id
+* A log in user can update their albums
+  * PATCH /api/abulms/:id
 
 # Comment 
 * A log in in user can comment on an album or photo
   * POST /api/comments
 * A log in user can delete their comment
   * DELETE /api/comments/:id
-* A log in user update their comment
+* A log in user can update their comment
   * PATCH /api/comments/:id
 
 # Star
