@@ -22,7 +22,7 @@ The API routes in this app are used to fetch the information that will be used b
 * A log in user can delete an album 
   * DELETE /api/albums/:id
 * A log in user can update their albums
-  * PATCH /api/abulms/:id
+  * PATCH /api/albums/:id
 
 # Comment 
 * A log in in user can comment on an album or photo
