@@ -5,7 +5,7 @@ The API routes in this app are used to fetch the information that will be used b
 * A log in user can upload pictures to their account.
   * POST /api/photos
 * A log in user can get all their photos.
-  * GET /api/photos
+  * GET /api/photos/private
 * A log in user can get a specific photo.
   * GET /api/photos/:id
 * A log in user can delete their pictures.
